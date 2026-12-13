@@ -1,0 +1,44 @@
+GCMACL/
+│
+├── configs/
+│   ├── config.py
+│   └── __init__.py
+|   |__constants.py
+│   └── paths.py
+│
+├── datasets/
+│   ├── dataset.py
+│   ├── transforms.py
+│   ├── tokenizer.py
+│   ├── dataloader.py
+│   └── __init__.py
+│
+├── models/
+│   ├── text_encoder.py
+│   ├── image_encoder.py
+│   ├── region_encoder.py          # Faster R-CNN
+│   ├── feature_fusion.py          # Swin + RCNN fusion
+│   ├── gccm.py
+│   ├── sfr.py
+│   ├── classifier.py
+│   ├── gcmacl.py
+│   └── __init__.py
+│
+├── losses/
+│   ├── contrastive_loss.py
+│   ├── classification_loss.py
+│   └── __init__.py
+│
+├── utils/
+│   ├── metrics.py
+│   ├── checkpoint.py
+│   ├── logger.py
+│   ├── seed.py
+│   └── __init__.py
+│
+├── train.py
+├── test.py
+├── inference.py
+├── requirements.txt
+├── README.md
+└── setup.py
